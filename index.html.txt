@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RK MOBILE HUB | Communication & Accessories</title>
+    <style>
+        /* CSS කොටස - වෙබ් අඩවියේ පෙනුම */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1a1a1a;
+            color: white;
+        }
+
+        header {
+            background-color: #000;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #f1c40f;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* ඔබ ඉල්ලූ වර්ණ සංකලනය */
+        .yellow-text {
+            color: #f1c40f; /* Yellow */
+        }
+
+        .white-text {
+            color: #ffffff; /* Mobile වචනය සඳහා */
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+        }
+
+        .hero {
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+        }
+
+        .btn {
+            background-color: #f1c40f;
+            color: black;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .container {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #2c2c2c;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border: 1px solid #f1c40f;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #000;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span class="yellow-text">RK</span> 
+            <span class="white-text">MOBILE</span> 
+            <span class="yellow-text">HUB</span>
+        </div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Accessories</a>
+            <a href="#">Repairs</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Best Communication & Mobile Accessories</h1>
+        <p>Quality products for your digital life.</p>
+        <button class="btn" onclick="welcomeMsg()">Explore Products</button>
+    </section>
+
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 40px;">Our Services</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Mobile Accessories</h3>
+                <p>High-quality chargers, covers, and tempered glass.</p>
+            </div>
+            <div class="card">
+                <h3>Reload & Data</h3>
+                <p>All types of mobile reloads and data packages available.</p>
+            </div>
+            <div class="card">
+                <h3>Phone Repairs</h3>
+                <p>Quick and reliable mobile phone servicing.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 <span class="yellow-text">RK MOBILE HUB</span>. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // JS කොටස - සරල ක්‍රියාකාරීත්වයක් සඳහා
+        function welcomeMsg() {
+            alert("Welcome to RK MOBILE HUB! We are under construction.");
+        }
+    </script>
+
+</body>
+</html>
